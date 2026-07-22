@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx next *)",
+      "Bash(./node_modules/.bin/firebase deploy *)",
+      "Bash(npx --yes firebase-tools deploy --only firestore:rules --project t360-a8d0a)",
+      "Bash(grep -n \"style={createBtn}\\\\|style={outlineBtn}\\\\|style={{ ...createBtn\\\\|style={{ ...outlineBtn\\\\|function BulkBtn\\\\|function ContactRow\\\\|const createBtn\\\\|const outlineBtn\\\\|onMouseEnter\" components/dashboard/ContactsManager.tsx)",
+      "Bash(npx tsc *)",
+      "Bash(npx eslint *)",
+      "Bash(sed -n '/export interface CampaignEvent/,/^}/p' lib/campaigns.ts)",
+      "Bash(sed -n '/export function computeRates/,/^}/p' lib/campaigns.ts)",
+      "Bash(sed -n '/export async function listCampaignEvents/,/^}/p' lib/campaigns.ts)"
+    ]
+  }
+}

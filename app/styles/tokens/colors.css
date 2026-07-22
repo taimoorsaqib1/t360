@@ -1,0 +1,96 @@
+/* ===========================================================================
+   T360nBeyond — Color tokens
+   Brand: confident, professional, optimistic. Blue trust + orange energy +
+   teal growth. Lots of clean white space; blue used for structure & CTAs,
+   orange reserved for accent / hover / single high-emphasis CTAs, teal for
+   secondary accents and the "Beyond" voice.
+   =========================================================================== */
+:root {
+  /* ---- Brand core ---- */
+  --t360-blue:        #2554A5;   /* primary — headers, primary buttons, links */
+  --t360-orange:      #F06C22;   /* secondary — accent, hover, hot CTA */
+  --t360-teal:        #1CBAA9;   /* accent — growth, highlights, "Beyond" */
+
+  /* ---- Blue ramp (primary) ---- */
+  --blue-900: #0D2A5E;   /* deep navy — dark CTA, footer bar */
+  --blue-800: #143A82;
+  --blue-700: #1C4793;
+  --blue-600: #2554A5;   /* = brand blue */
+  --blue-500: #3D6CBE;
+  --blue-400: #6B92D4;
+  --blue-300: #9DB8E4;
+  --blue-200: #C9D8F0;
+  --blue-100: #E6EDF9;
+  --blue-50:  #F2F6FC;
+
+  /* ---- Orange ramp (secondary) ---- */
+  --orange-700: #C2470C;
+  --orange-600: #F06C22;  /* = brand orange */
+  --orange-500: #F4853F;
+  --orange-300: #F9B488;
+  --orange-100: #FDE7D6;
+  --orange-50:  #FEF4EC;
+
+  /* ---- Teal ramp (accent) ---- */
+  --teal-700: #138073;
+  --teal-600: #1CBAA9;  /* = brand teal */
+  --teal-400: #4FD0C2;
+  --teal-200: #A8E9E1;
+  --teal-100: #DBF6F2;
+
+  /* ---- Neutrals (cool gray, slight blue cast) ---- */
+  --gray-900: #1A2233;   /* headings on light */
+  --gray-800: #2C3445;
+  --gray-700: #475063;
+  --gray-600: #5E6678;   /* body text */
+  --gray-500: #818A9C;
+  --gray-400: #A9B0BF;
+  --gray-300: #CDD2DC;   /* borders */
+  --gray-200: #E3E7EE;   /* subtle borders / dividers */
+  --gray-100: #EFF2F7;   /* tinted surface */
+  --gray-50:  #F7F9FC;   /* page wash */
+  --white:    #FFFFFF;
+  --black:    #0B0F18;
+
+  /* ---- Semantic: text ---- */
+  --text-heading:   var(--gray-900);
+  --text-body:      var(--gray-600);
+  --text-muted:     var(--gray-500);
+  --text-on-brand:  var(--white);
+  --text-link:      var(--t360-blue);
+  --text-link-hover:var(--t360-orange);
+  --text-brand:     var(--t360-blue);
+  --text-accent:    var(--teal-700);
+
+  /* ---- Semantic: surfaces ---- */
+  --surface-page:    var(--white);
+  --surface-wash:    var(--gray-50);
+  --surface-card:    var(--white);
+  --surface-tint:    var(--blue-50);
+  --surface-brand:   var(--t360-blue);
+  --surface-brand-deep: var(--blue-900);
+  --surface-inverse: var(--blue-900);
+
+  /* ---- Semantic: borders ---- */
+  --border-subtle:  var(--gray-200);
+  --border-default: var(--gray-300);
+  --border-brand:   var(--t360-blue);
+  --border-focus:   var(--blue-400);
+
+  /* ---- Semantic: interactive ---- */
+  --action-primary:        var(--t360-blue);
+  --action-primary-hover:  var(--blue-800);
+  --action-accent:         var(--t360-orange);
+  --action-accent-hover:   var(--orange-700);
+  --action-teal:           var(--t360-teal);
+  --action-teal-hover:     var(--teal-700);
+
+  /* ---- Status ---- */
+  --success: #1F9D57;
+  --warning: #E8A317;
+  --error:   #D84A3B;
+  --info:    var(--t360-blue);
+
+  /* ---- Section gradient wash (about/hero panels) ---- */
+  --wash-gradient: linear-gradient(180deg, #FFFFFF 0%, #E9EEF8 100%); /* @kind color */
+}

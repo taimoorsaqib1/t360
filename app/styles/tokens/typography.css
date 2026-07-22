@@ -1,0 +1,66 @@
+/* ===========================================================================
+   T360nBeyond — Typography tokens
+   Display/headings: Montserrat (bold geometric, confident).
+   Body/UI: Open Sans (humanist, highly legible — fits an education product).
+   Script accent ("Beyond" voice) lives in the logo only; not a webfont here.
+   =========================================================================== */
+:root {
+  /* ---- Families ---- */
+  --font-display: "Montserrat", "Segoe UI", system-ui, sans-serif;
+  --font-body:    "Open Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono:    ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* ---- Weights ---- */
+  --fw-regular:  400; /* @kind font */
+  --fw-medium:   500; /* @kind font */
+  --fw-semibold: 600; /* @kind font */
+  --fw-bold:     700; /* @kind font */
+  --fw-extra:    800; /* @kind font */
+
+  /* ---- Type scale (1.25 major-third-ish, tuned) ---- */
+  --fs-display:  56px;  /* hero H1 */
+  --fs-h1:       40px;
+  --fs-h2:       32px;
+  --fs-h3:       24px;
+  --fs-h4:       20px;
+  --fs-lead:     19px;  /* intro paragraph */
+  --fs-body:     16px;
+  --fs-sm:       14px;
+  --fs-xs:       12px;
+  --fs-eyebrow:  13px;  /* uppercase label */
+
+  /* ---- Line heights ---- */
+  --lh-tight:   1.1;  /* @kind font */
+  --lh-heading: 1.2;  /* @kind font */
+  --lh-snug:    1.4;  /* @kind font */
+  --lh-body:    1.65; /* @kind font */
+
+  /* ---- Letter spacing ---- */
+  --ls-tight:   -0.02em; /* @kind font */
+  --ls-normal:  0;       /* @kind font */
+  --ls-eyebrow: 0.12em;  /* @kind font */
+}
+
+/* ---- Base element styling (opt-in via consuming the tokens) ---- */
+.t360-h1, .t360-display {
+  font-family: var(--font-display);
+  font-weight: var(--fw-extra);
+  color: var(--text-heading);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-tight);
+}
+.t360-eyebrow {
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-eyebrow);
+  letter-spacing: var(--ls-eyebrow);
+  text-transform: uppercase;
+  color: var(--text-brand);
+}
+.t360-body {
+  font-family: var(--font-body);
+  font-weight: var(--fw-regular);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--text-body);
+}
